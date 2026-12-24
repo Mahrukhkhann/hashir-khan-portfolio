@@ -301,7 +301,7 @@ new Typed("#typed-text", {
         "Civil Engineer",
         "Construction Planner",
         "Site Supervisor",
-        "Project Manager",
+        // "Project Manager",
         "Quality Control Engineer"
     ],
 
